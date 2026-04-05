@@ -1,0 +1,156 @@
+[
+  {
+    "id": "jin-tv",
+    "name": "Jin TV",
+    "logo": "https://i.imgur.com/37ajg2j.png",
+    "streamUrl": "https://live.jintv.org/medialive/jintv.m3u8",
+    "language": "Kurmanji",
+    "category": "Culture",
+    "quality": "SD",
+    "descEn": "Women-focused cultural and social channel broadcasting from Europe in Kurmanji Kurdish",
+    "descKu": "کەناڵی کلتووری و کۆمەڵایەتی تایبەت بە ژنان، لە ئەوروپاوە بە کورمانجی وەشان دەکات"
+  },
+  {
+    "id": "kurd-channel",
+    "name": "Kurd Channel",
+    "logo": "https://i.imgur.com/xPwzad9.png",
+    "streamUrl": "https://kurdchhls.wns.live/hls/stream.m3u8",
+    "language": "Sorani",
+    "category": "General",
+    "quality": "SD",
+    "descEn": "General entertainment and variety channel broadcasting in Sorani Kurdish",
+    "descKu": "کەناڵی گشتی و فەرهەنگی بە زمانی سۆرانی وەشان دەکات"
+  },
+  {
+    "id": "kurdistan-24",
+    "name": "Kurdistan 24",
+    "logo": "https://i.imgur.com/9QWs2ms.png",
+    "streamUrl": "https://d1x82nydcxndze.cloudfront.net/live/index.m3u8",
+    "language": "Sorani",
+    "category": "News",
+    "quality": "HD",
+    "descEn": "Leading 24-hour Kurdish news channel covering regional and international events from Erbil",
+    "descKu": "کەناڵی هەواڵی ٢٤ کاتژمێری کوردی، ڕووداوەکانی ناوچەیی و نێودەوڵەتی لە هەولێرەوە بڵاو دەکاتەوە"
+  },
+  {
+    "id": "kurdistan-tv",
+    "name": "Kurdistan TV",
+    "logo": "https://i.imgur.com/mjQptpc.png",
+    "streamUrl": "https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8",
+    "language": "Sorani",
+    "category": "General",
+    "quality": "HD",
+    "descEn": "Official channel of the Kurdistan Regional Government with news, culture,  and entertainment programs",
+    "descKu": "کەناڵی فەرمی حکومەتی هەرێمی کوردستان، بەرنامەی هەواڵ و کلتوور و چالاکی پێشکەش دەکات"
+  },
+  {
+    "id": "kurdmax-music",
+    "name": "KurdMax Music",
+    "logo": "https://i.imgur.com/otnIdEu.png",
+    "streamUrl": "https://6476e46b58f91.streamlock.net/music/MUSIC2402/playlist.m3u8",
+    "language": "Sorani",
+    "category": "Music",
+    "quality": "HD",
+    "descEn": "Non-stop Kurdish music videos and live performances around the clock",
+    "descKu": "ڤیدیۆی مۆسیقای کوردی و کۆنسێرتی زیندوو بە شێوەی بەردەوام"
+  },
+  {
+    "id": "kurdmax-show",
+    "name": "KurdMax Show",
+    "logo": "https://i.imgur.com/XTmyGmL.png",
+    "streamUrl": "https://6476e46b58f91.streamlock.net/liveTrans/SHOWS123/playlist.m3u8",
+    "language": "Sorani",
+    "category": "Entertainment",
+    "quality": "HD",
+    "descEn": "Entertainment channel featuring talk shows, comedy, and popular Kurdish TV series",
+    "descKu": "کەناڵی چالاکی، بەرنامەی تۆک شۆ و کۆمیدیا و زنجیرە درامای کوردی"
+  },
+  {
+    "id": "kurdmax-sorani",
+    "name": "KurdMax Sorani",
+    "logo": "https://i.imgur.com/JkK8HG8.png",
+    "streamUrl": "https://6476e46b58f91.streamlock.net/liveTrans/KURDS2211/playlist.m3u8",
+    "language": "Sorani",
+    "category": "Entertainment",
+    "quality": "HD",
+    "descEn": "Popular Sorani-language entertainment channel with movies, series, and variety shows",
+    "descKu": "کەناڵی چالاکی بە سۆرانی، فیلم و زنجیرە و بەرنامەی جۆراوجۆر"
+  },
+  {
+    "id": "kurdsat",
+    "name": "Kurdsat",
+    "logo": "https://i.imgur.com/UAbSwYA.png",
+    "streamUrl": "https://iko-live.akamaized.net/KurdsatTV/master.m3u8",
+    "language": "Sorani",
+    "category": "Entertainment",
+    "quality": "HD",
+    "descEn": "One of the oldest Kurdish satellite channels offering diverse cultural and entertainment content",
+    "descKu": "یەکێک لە کۆنترین کەناڵە ساتەلایتییەکانی کوردی، ناوەڕۆکی کلتووری و چالاکی جۆراوجۆر"
+  },
+  {
+    "id": "kurdsat-news",
+    "name": "Kurdsat News",
+    "logo": "https://i.imgur.com/F3XRwkt.png",
+    "streamUrl": "https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8",
+    "language": "Sorani",
+    "category": "News",
+    "quality": "HD",
+    "descEn": "Dedicated 24/7 news channel by Kurdsat covering Kurdistan and the Middle East",
+    "descKu": "کەناڵی هەواڵی ٢٤ کاتژمێری کوردسات، هەواڵی کوردستان و ڕۆژهەڵاتی ناوەڕاست"
+  },
+  {
+    "id": "rudaw-tv",
+    "name": "Rudaw TV",
+    "logo": "https://i.imgur.com/Zo3IWOn.png",
+    "streamUrl": "https://svs.itworkscdn.net/rudawlive/rudawlive.smil/playlist.m3u8",
+    "language": "Sorani",
+    "category": "News",
+    "quality": "HD",
+    "descEn": "Major independent Kurdish news network with bureaus across the Middle East and worldwide",
+    "descKu": "تۆڕی سەربەخۆی هەواڵی کوردی، نوێنەرایەتی لە ڕۆژهەڵاتی ناوەڕاست و جیهان هەیە"
+  },
+  {
+    "id": "sterk-tv",
+    "name": "Stêrk TV",
+    "logo": "https://i.imgur.com/bIheNAI.png",
+    "streamUrl": "https://zindi.sterk.tv/live/sterk.m3u8",
+    "language": "Kurmanji",
+    "category": "News",
+    "quality": "HD",
+    "descEn": "Kurmanji-language news and current affairs channel broadcasting from Belgium",
+    "descKu": "کەناڵی هەواڵ و بابەتی ڕۆژانە بە کورمانجی، لە بەلجیکاوە وەشان دەکات"
+  },
+  {
+    "id": "trt-kurdi",
+    "name": "TRT Kurdî",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/960px-TRT_Kurd%C3%AE_logo.svg.png",
+    "streamUrl": "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8",
+    "language": "Kurmanji",
+    "category": "General",
+    "quality": "HD",
+    "descEn": "Turkish state broadcaster's Kurdish-language channel with news, documentaries, and cultural programs",
+    "descKu": "کەناڵی کوردی ڕادیۆ تەلەڤزیۆنی تورکیا، هەواڵ و بەڵگەفیلم و بەرنامەی کلتووری"
+  },
+  {
+    "id": "zarok-tv",
+    "name": "Zarok TV",
+    "logo": "https://i.imgur.com/o0eevnb.png",
+    "streamUrl": "https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8",
+    "language": "Kurmanji",
+    "category": "Kids",
+    "quality": "HD",
+    "descEn": "First Kurdish children's channel with cartoons and educational programs in Kurmanji",
+    "descKu": "یەکەم کەناڵی منداڵانی کوردی، کارتۆن و بەرنامەی پەروەردەیی بە کورمانجی"
+  },
+  {
+    "id": "zarok-tv-sorani",
+    "name": "Zarok TV Sorani",
+    "logo": "https://i.imgur.com/o0eevnb.png",
+    "streamUrl": "https://zindisorani.zaroktv.com.tr/hls/stream.m3u8",
+    "language": "Sorani",
+    "category": "Kids",
+    "quality": "HD",
+    "descEn": "Sorani-language version of Zarok TV with cartoons and kids' educational content",
+    "descKu": "وەشانی سۆرانی زارۆک تیڤی، کارتۆن و ناوەڕۆکی پەروەردەیی بۆ منداڵان"
+  }
+]
